@@ -1,0 +1,2 @@
+- Any modern web browser (Chrome, Edge, Firefox, Safari, etc.)
+- No installation, dependencies, or backend needed
